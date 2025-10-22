@@ -1,0 +1,4 @@
+# Primary fails, SINGLE mode
+GT4500,10,1,10,0  # primary store has 100% failure
+TORPEDO,SINGLE
+EXIT

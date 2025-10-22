@@ -1,0 +1,4 @@
+# Test 3: Primary empty, secondary fires
+GT4500,0,0,10,0
+TORPEDO,SINGLE
+EXIT

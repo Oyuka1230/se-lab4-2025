@@ -1,0 +1,5 @@
+# Test 6: Fire ALL torpedoes, primary empty
+GT4500,0,0,5,0
+TORPEDO,ALL
+EXIT
+

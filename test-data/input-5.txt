@@ -1,0 +1,4 @@
+# Test 5: Fire ALL torpedoes
+GT4500,5,0,5,0
+TORPEDO,ALL
+EXIT

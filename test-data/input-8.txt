@@ -1,0 +1,5 @@
+# Secondary fails during alternating SINGLE
+GT4500,10,0,10,1  # secondary has 100% failure
+TORPEDO,SINGLE  # first shot, primary
+TORPEDO,SINGLE  # second shot, secondary fails
+EXIT
