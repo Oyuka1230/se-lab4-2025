@@ -1,4 +1,3 @@
-# Test 5: Fire ALL torpedoes
-GT4500,5,0,5,0
-TORPEDO,ALL
-EXIT
+GT4500,2,1,2,0
+TORPEDO,SINGLE  # primary fails, should not try secondary
+TORPEDO,ALL     # primary fails, secondary fires

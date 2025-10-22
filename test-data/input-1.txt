@@ -1,4 +1,6 @@
-# Test 1: Fire SINGLE with both stores full
-GT4500,10,0,10,0
-TORPEDO,SINGLE  
-EXIT
+# Create a ship with torpedoes that never fail
+GT4500,2,0,2,0
+TORPEDO,SINGLE  # should fire primary
+TORPEDO,SINGLE  # should fire secondary
+TORPEDO,SINGLE  # back to primary
+TORPEDO,SINGLE  # back to secondary

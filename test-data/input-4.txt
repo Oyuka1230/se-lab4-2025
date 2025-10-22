@@ -1,4 +1,5 @@
-# Test 4: Both stores empty, cannot fire
-GT4500,0,0,0,0
-TORPEDO,SINGLE
-EXIT
+# Secondary empty, primary still has torpedoes
+GT4500,2,0,1,0
+TORPEDO,SINGLE  # fires primary
+TORPEDO,SINGLE  # fires secondary
+TORPEDO,SINGLE  # secondary empty, back to primary
