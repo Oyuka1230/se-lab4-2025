@@ -1,0 +1,3 @@
+# Ship with torpedoes that never fail
+GT4500,2,0,2,0
+TORPEDO,ALL  # fire all torpedo stores

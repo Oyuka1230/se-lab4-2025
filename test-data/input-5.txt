@@ -1,0 +1,3 @@
+GT4500,2,1,2,0
+TORPEDO,SINGLE  # primary fails, should not try secondary
+TORPEDO,ALL     # primary fails, secondary fires
