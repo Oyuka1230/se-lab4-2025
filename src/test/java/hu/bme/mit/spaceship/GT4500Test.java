@@ -15,6 +15,18 @@ class GT4500Test {
     }
 
     @Test
+void fireLaser_SingleAndAll() {
+    // SINGLE mode
+    boolean singleResult = ship.fireLaser(FiringMode.SINGLE);
+    assertEquals(false, singleResult); // matches the current stub implementation
+
+    // ALL mode
+    boolean allResult = ship.fireLaser(FiringMode.ALL);
+    assertEquals(false, allResult); // matches the current stub implementation
+}
+
+    
+    @Test
     void fireTorpedo_Single_Success() {
         // Arrange
 
